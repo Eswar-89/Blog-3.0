@@ -1,0 +1,3 @@
+-- Insert sample posts once you have a user (replace USER_ID with actual id)
+-- Example:
+-- INSERT INTO posts (title, content, user_id) VALUES ('Why My Coffee Needs Coffee', 'I tried making coffee without coffee. Now I\'m just sad and confused.', 1);
